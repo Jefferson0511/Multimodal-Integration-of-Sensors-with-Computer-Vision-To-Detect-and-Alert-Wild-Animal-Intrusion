@@ -1,0 +1,35 @@
+# Secrets
+.env
+
+# Model weights
+*.pt
+*.pth
+*.onnx
+
+# Raw dataset (see README for Roboflow link)
+**/Animal-detection-yolov8-4/train/
+**/Animal-detection-yolov8-4/valid/
+**/Animal-detection-yolov8-4/test/
+*.cache
+
+# Video / image test assets
+*.mp4
+*.avi
+*.mov
+
+# Logs and run outputs
+*.log
+*.csv
+runs/
+*.egg-info/
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.virtual_documents/
+
+# Virtual environments
+venv/
+env/
+.venv/
